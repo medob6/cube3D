@@ -167,7 +167,7 @@ make
 
 **Mohamed Boussetta** — Core engine, rendering pipeline, raycasting optimization, video player integration, and performance enhancements
 
-**Omar Bencherif** — Map parsing, UI system, game logic, portal mechanics, and menu integration
+**Omar Bencherif** — Map parsing, UI system, and menu integration
 
 ---
 
