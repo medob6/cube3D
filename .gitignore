@@ -8,6 +8,7 @@
 
 # === Build Artifacts ===
 cub
+cub3D
 cub.dSYM/
 *.log
 *.tmp

@@ -49,8 +49,7 @@ cd ffmpeg-$FFMPEG_VERSION
   --disable-doc \
   --enable-static \
   --disable-shared \
-  --disable-programs \
-  --enable-shared
+  --disable-programs
 
 make -j$(nproc)
 make install
