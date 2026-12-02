@@ -6,7 +6,7 @@
 
 ## 🌟 Overview
 
-**Cub3D** is a fully optimized 3D raycasting game engine developed as part of the **42 / 1337 School** curriculum. What began as a challenge to creat a game similar to *Wolfenstein 3D* evolved into a sophisticated, modular engine featuring mouse-controlled views, dynamic menus, portals, and in-engine video playback.
+**Cub3D** is a fully optimized 3D raycasting game engine developed as part of the **42 / 1337 School** curriculum. What began as a challenge to create a game similar to *Wolfenstein 3D* evolved into a sophisticated, modular engine featuring mouse-controlled views, dynamic menus, portals, and in-engine video playback.
 
 ### Vision
 
@@ -33,104 +33,37 @@ Our approach is built on four pillars:
 The foundation of Cub3D includes:
 
 - **🧭 DDA Raycasting** — Precise wall collision detection and texture mapping
+
 - **⚡ Optimized Rendering** — Selective redraws targeting only changed regions (sky, floor, walls)
+
 - **🧩 Smart Map Parsing** — Automatic validation, space padding, and comprehensive boundary checks
+
 - **🧮 Advanced Corrections** — Fisheye distortion removal and distance computation reuse
-- **🗺️ Interactive Minimap** — GTA-inspired real-time player tracking with directional display
 
-### 📸 Mandatory Visuals
+## 🔧 Setup
 
-**Main Gameplay View:**  
->
-![Game View](Game_screenshots/mandatory1.png)
-
-**Minimap System:**  
-
-![Minimap](Game_screenshots/minimap_mandatory.png)
-
----
-
-## 🚀 Bonus Part – The Complete Experience
-
-The bonus features transform Cub3D from a technical demo into a fully-fledged game prototype.
-
-### Enhanced Features
-
-- **🧭 Mouse-Controlled View** — Fluid rotation and aiming via mouse movement
-- **🖱️ Interactive Doors** — Click to open/close with full raycasting and collision integration
-- **🎥 Custom Video Player** — Built with **libav/avcodec** + **OpenSSL** for in-engine HTTPS video streaming
-- **🌈 Vertical Look** — Dynamic sky/floor viewing with **↑/↓ arrows**
-- **🧩 Flood-Fill Validation** — Guaranteed map enclosure and integrity
-- **🧠 Menu System** — Graphical UI with mouse-navigable Start, Exit, and Controls pages
-- **🔮 Portal Mechanics** — Functional teleportation system linking map regions
-- **🗺️ Enhanced Minimap** — Real-time display of doors, portals, and player movement
-
-### 🎬 Visual Showcase (Bonus Part)
-
-**Gameplay Video Showcase:**  
-> 
-[Watch Gameplay Video](Game_screenshots/bonus_showcase_video.mp4)
-
-**Door System:**  
-> 
-![Door System](Game_screenshots/door_bonus.png)
-
-**Main Menu & Controls Page:**  
->
-![Menu and Controls](Game_screenshots/menu.png)
-
-**Portal System:**  
->
-![Portal](Game_screenshots/portal.png)
-
-**Bonus Minimap (With Doors & Portals):**  
->
-![Bonus Minimap](Game_screenshots/bonus_minimap.png)
-
----
-
-## 🎮 Controls
-
-| Action | Input |
-|--------|-------|
-| Move Forward/Backward | **W** / **S** |
-| Strafe Left/Right | **A** / **D** |
-| Rotate View | **←** / **→** |
-| Look Up/Down | **↑** / **↓** |
-| Menu Interaction | **Mouse Click** |
-| Door Interaction | **Left Mouse Click** |
-| Mouse Rotation | **Mouse Movement** |
-| Exit Game | **ESC** |
-
----
-
-## 🧩 Project Structure
-
-```
-cube3D/
-├── bonus/                 → Bonus feature source and assets
-├── mandatory/             → Core engine source and assets
-├── mlx_linux/             → MiniLibX graphics library
-├── Game_screenshots/      → Screenshots and visuals for README
-├── Makefile               → Build system
-├── README.md              → This README file
-├── setup.sh               → Environment setup script
-```
----
-
-## 🛠️ Build & Run
+### 1) Clone the repository
 
 ```bash
-# Install neccesery libs
-./setup
-# Clone the repository
 git clone https://github.com/medob6/cube3D.git
 cd cube3D
+```
 
-# Build the project
+### 2) Run setup script
+
+```bash
+./setup.sh
+```
+
+### 3) Build the project
+
+```bash
 make
+```
 
-# Run with a map file
+### 4) Run with a map file
+
+```bash
 ./cub3D maps/example.cub
 ```
 
@@ -141,6 +74,8 @@ make
 **DDA Raycasting Algorithm** — Accurate wall detection with minimal performance overhead
 
 **Selective Rendering System** — Intelligent redraw strategy targeting only updated regions
+
+**Optimized Minimap Rendering** — Canvas-based minimap with player position tracking
 
 **Trigonometric Optimization** — Distance reuse and angle correction for enhanced performance
 
